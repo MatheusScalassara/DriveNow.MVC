@@ -1,0 +1,37 @@
+﻿@model DriveNow.MVC.Models.Veiculo
+
+<h1>Editar Informações</h1>
+<hr />
+
+<div>
+    <div class="row">
+        <div class="col-md-4">
+            <form asp-action="EditarVeiculo" method="post">
+                <input type="hidden" asp-for="Id" />
+                <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+                <div class="form-group">
+                    <label asp-for="Modelo"></label>
+                    <input asp-for="Modelo" class="form-control" />
+                </div>
+                <div class="form-group">
+                    <label asp-for="Placa"></label>
+                    <input asp-for="Placa" class="form-control" />
+                </div>
+                <div class="form-group">
+                    <label asp-for="ValorDiaria"></label>
+                    <input asp-for="ValorDiaria" class="form-control" />
+                </div>
+                <div class="form-group">
+                    <label asp-for="AgenciaId"></label>
+                    <input asp-for="AgenciaId" class="form-control" />
+                </div>
+                <div class="form-group">
+                    <label asp-for="Agencia"></label>
+                    <input asp-for="Agencia" class="form-control" />
+                </div>
+                <button type="submit" class="btn btn-primary">Salvar Alterações</button>
+                <a href="@Url.Action("Index", "Clientes")" class="btn btn-secondary">Cancelar</a>
+            </form>
+        </div>
+    </div>
+</div>

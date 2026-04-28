@@ -1,0 +1,32 @@
+﻿@model IEnumerable<DriveNow.MVC.Models.Veiculo>
+
+<h1>Detalhes do Veículo</h1>
+<hr />
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Modelo</th>
+            <th>Placa</th>
+            <th>Valor Diaria</th>
+            <th>AgenciaId</th>
+            <th>Agencia</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var veiculo in Model)
+        {
+            <tr>
+                <td>@veiculo.Modelo</td>
+                <td>@veiculo.Placa</td>
+                <td>@veiculo.ValorDiaria</td>
+                <td>@veiculo.AgenciaId</td>
+                <td>@veiculo.Agencia</td>
+                <td>
+                    <a href="@Url.Action("Edit", "Clientes", new { id = veiculo.Id })" class="btn btn-warning">Editar</a>
+                    <a href="@Url.Action("Delete", "Clientes", new { id = veiculo.Id })" class="btn btn-danger">Excluir</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

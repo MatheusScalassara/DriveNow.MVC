@@ -1,0 +1,29 @@
+﻿@model IEnumerable<DriveNow.MVC.Models.Agencia>
+
+<h1>Lista de Agencias</h1>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>NomeFantasia</th>
+            <th>Cep</th>
+            <th>Logradouro</th>
+            <th>Bairro</th>
+            <th>Localidade</th>
+            <th>Uf</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var agencia in Model)
+        {
+            <tr>
+                <td>@agencia.NomeFantasia</td>
+                <td>@agencia.Cep</td>
+                <td>@agencia.Logradouro</td>
+                <td>@agencia.Bairro</td>
+                <td>@agencia.Localidade</td>
+                <td>@agencia.Uf</td>
+            </tr>
+        }
+    </tbody>
+</table>

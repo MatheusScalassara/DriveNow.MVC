@@ -1,0 +1,40 @@
+﻿@model DriveNow.MVC.Models.Veiculo
+
+<h1>Registrar Veiculo</h1>
+<hr />
+
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="CriarVeiculo" method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <label asp-for="Modelo"></label>
+                <input asp-for="Modelo" class="form-control" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Placa"></label>
+                <input asp-for="Placa" class="form-control" />
+            </div>
+            <div class="form-group">
+                <label asp-for="ValorDiaria"></label>
+                <input asp-for="ValorDiaria" class="form-control" />
+            </div>
+            <div class="form-group">
+                <label asp-for="AgenciaId"></label>
+                <input asp-for="AgenciaId" class="form-control" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Agencia"></label>
+                <input asp-for="Agencia" class="form-control" />
+            </div>
+            <div class="col-md-8 mb-3">
+                <label asp-for="FotoUpload" class="form-label">Foto do Veículo</label>
+                <input asp-for="FotoUpload" class="form-control" type="file" accept="image/*" />
+                <span asp-validation-for="FotoUpload" class="text-danger"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Registrar</button>
+            <a asp-action="Index" class="btn btn-outline-secondary">Cancelar</a>
+        </form>
+    </div>
+</div>

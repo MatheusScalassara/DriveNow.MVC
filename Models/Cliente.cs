@@ -1,4 +1,5 @@
 ﻿using System.ComponentModel.DataAnnotations;
+using Microsoft.AspNetCore.Http;
 
 namespace DriveNow.MVC.Models
 {
@@ -11,5 +12,7 @@ namespace DriveNow.MVC.Models
         public string Email { get; set; }
         [Required, StringLength(11, MinimumLength = 11, ErrorMessage = "CPF deve conter exatamente 11 dígitos.")]
         public string Cpf { get; set; }
+        public IFormFile? FotoUpload { get; set; }
+        public string? FotoUrl { get; set; }
     }
 }

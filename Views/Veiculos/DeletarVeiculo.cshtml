@@ -1,0 +1,17 @@
+﻿@model DriveNow.MVC.Models.Veiculo
+
+<div class="row">
+    <div class="col-md-4">
+        <h3>Tem certeza que deseja deletar este veículo?</h3>
+        <p><strong>Nome:</strong> @Model.Modelo</p>
+        <p><strong>Email:</strong> @Model.Placa</p>
+        <p><strong>CPF:</strong> @Model.ValorDiaria</p>
+        <p><strong>Agência ID:</strong> @Model.AgenciaId</p>
+        <p><strong>Agência:</strong> @Model.Agencia</p>
+        <form asp-action="ExcluirVeiculo" method="post">
+            <input type="hidden" asp-for="Id" />
+            <button type="submit" class="btn btn-danger">Deletar</button>
+            <a href="@Url.Action("Index", "Clientes")" class="btn btn-secondary">Cancelar</a>
+        </form>
+    </div>
+</div>
